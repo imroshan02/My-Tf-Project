@@ -26,3 +26,20 @@ variable "nat_mode" {
   type    = string
   default = "none"
 }
+
+variable "enable_alb" {
+  type = bool
+}
+
+variable "enable_service" {
+  type = bool
+}
+
+variable "image_tag" {
+  type = string
+  default     = ""
+}
+
+variable "container_image" {
+  type = string
+}

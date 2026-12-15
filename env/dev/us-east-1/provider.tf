@@ -1,10 +1,10 @@
 provider "aws" {
-  region              = "us-east-2"
+  region              = "us-east-1"
   allowed_account_ids = [var.aws_account_id]
 
   default_tags {
     tags = {
-      Project     = "multi-region-env"
+      Project     = "My-Tf-Project"
       Environment = var.env
       ManagedBy   = "terraform"
     }
